@@ -110,3 +110,13 @@ class ReviewOutSchema(BaseModel):
     rating: int
     comment: str
     created_date: datetime
+
+
+class HouseSchema(BaseModel):
+    GrLivArea: int
+    YearBuilt: int
+    GarageCars: int
+    TotalBsmtSF: int
+    FullBath: int
+    OverallQual: int
+    Neighborhood: str
